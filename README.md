@@ -2,6 +2,8 @@
 
 Record extra-work line items and supporting evidence in a change-order packet for review.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 [![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-9NGKPNG4KC03?style=flat&logo=windows)](https://apps.microsoft.com/detail/9NGKPNG4KC03)
 [![Product Overview](https://img.shields.io/badge/JE_Horizon-Official_Website-0ea5e9?style=flat)](https://jehorizon.com/scopestamp/)
 
@@ -78,3 +80,7 @@ Credit applies to this public product documentation. See the repository license 
   url = {https://github.com/jarvist0254/scopestamp}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
